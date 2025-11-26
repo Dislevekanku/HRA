@@ -1,0 +1,11 @@
+name: production
+description: Production evaluation configuration for pre-deployment testing
+dataset_path: data/eval_cases.jsonl
+agent_version: production
+max_cases: null  # Run all cases
+skip_errors: false  # Fail on errors in production
+thresholds:
+  pico_avg_recall: 0.75
+  error_rate: 0.05
+  avg_latency_ms: 20000  # 20 seconds max average latency
+

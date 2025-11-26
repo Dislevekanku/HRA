@@ -1,0 +1,10 @@
+name: baseline
+description: Baseline evaluation configuration for standard testing
+dataset_path: data/eval_cases.jsonl
+agent_version: baseline
+max_cases: null  # Run all cases
+skip_errors: true
+thresholds:
+  pico_avg_recall: 0.70
+  error_rate: 0.10
+

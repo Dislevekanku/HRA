@@ -1,0 +1,44 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv
+venv/
+env/
+ENV/
+.env
+*.log
+.git
+.gitignore
+*.md
+.DS_Store
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Frontend (not needed in container)
+frontend/
+node_modules/
+
+# Test files
+tests/
+test_*.py
+*_test.py
+
+# Development files
+data/
+eval_configs/
+infra/
+
+# Documentation
+*.md
+!README.md
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
