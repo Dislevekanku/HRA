@@ -72,6 +72,9 @@ coverage.xml
 *.log
 test_result.json
 *_result.json
+test_*.py
+evaluate_agent.py
+eval_configs/
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -110,4 +113,13 @@ deployment/secrets/
 *.orig
 *.swp
 *~
+
+# Development documentation (not for capstone submission)
+PHASE*.md
+*SETUP*.md
+INTERFACE_SETUP.md
+PILOT_DEPLOYMENT.md
+TEST_RESULTS.md
+QUICK_DEPLOY.md
+deploy_now.ps1
 
